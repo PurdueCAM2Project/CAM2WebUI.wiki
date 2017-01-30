@@ -2,13 +2,13 @@ Keeping uniform code style across all parts of a project goes a long way in ensu
 
 For consistency, this project uses Google style guides:
 
-+ [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
++ [Python](https://google.github.io/styleguide/pyguide.html)
 
-+ [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
++ [JavaScript](https://google.github.io/styleguide/jsguide.html)
 
-+ [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml)
++ [HTML/CSS](https://google.github.io/styleguide/htmlcssguide.xml)
 
-+ [Shell Style Guide](https://google.github.io/styleguide/shell.xml)
++ [Shell](https://google.github.io/styleguide/shell.xml)
 
 
 
