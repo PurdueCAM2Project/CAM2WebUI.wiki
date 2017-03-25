@@ -10,7 +10,7 @@ pip install -r requirements.txt
 
 ## Exporting config vars
 
-Django expects several environment variables on startup. For each required environment variables, execute
+Django expects several environment variables on startup. For each required environment variable, execute
 
 ```bash
 export <VAR_NAME>=<value>
