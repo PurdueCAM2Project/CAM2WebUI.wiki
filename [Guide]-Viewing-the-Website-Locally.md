@@ -8,11 +8,10 @@ After cloning the repository, there are three steps to viewing the website local
 pip install -r requirements.txt
 ```
 
-In case some compilation errors related to psycopg2. In **Ubuntu**, execute following commend:
-(this project is focused on Python 3.6, thus python3.6-dev is used as example)
+If you are using Ubuntu, you may get compilation errors related to psycopg2. In this case, install the needed libraries with:
 
 ```bash
-sudo apt-get install libpq-dev python3.6-dev
+sudo apt-get install libpq-dev python3-dev
 ```
 
 ## Exporting config vars
