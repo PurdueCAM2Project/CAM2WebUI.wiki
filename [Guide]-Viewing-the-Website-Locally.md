@@ -8,6 +8,13 @@ After cloning the repository, there are three steps to viewing the website local
 pip install -r requirements.txt
 ```
 
+In case some compilation errors related to psycopg2. In **Ubuntu**, execute following commend:
+(this project is focused on Python 3.6, thus python3.6-dev is used as example)
+
+```bash
+sudo apt-get install libpq-dev python3.6-dev
+```
+
 ## Exporting config vars
 
 Django expects several environment variables on startup. For each required environment variable, execute
