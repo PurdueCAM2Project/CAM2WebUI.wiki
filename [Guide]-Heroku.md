@@ -11,7 +11,7 @@ It can be difficult to know if the changes you made will compile properly on Her
 To test the contents of `feature-branch` on the staging site, use
 
 ```
-git push heroku-staging feature-branch:master
+git push staging feature-branch:master
 ```
 
 Then [open the staging site](https://cam2webui-staging.herokuapp.com) and take a look.
