@@ -9,7 +9,7 @@ To better distinguish the imported views and views written by ourselves, we impo
     from django.contrib.auth import views as auth_views
   
 ### Routing the URLS:
-Since all of the links related to login and register is in app “app”, so we will put our URLs in app.urls(If there isn't such file, create one) and include them in our project URLs (inside the folder that has settings.py).
+Since all of the links related to login and register is in app “app”, so we will put our URLs in app.urls(If there isn't such a file, create one) and include them in our project URLs (inside the folder that has settings.py).
   
 >cam2webui/urls.py
   
