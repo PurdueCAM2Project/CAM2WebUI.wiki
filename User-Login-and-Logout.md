@@ -9,7 +9,7 @@ To better distinguish the imported views and views written by ourselves, we impo
     from django.contrib.auth import views as auth_views
   
 ### Routing the URLS:
-Since all of the links related to login and register is in app “app”, so we will put our urls in app.urls and include them in our project urls (inside the folder that has settings.py).
+Since all of the links related to login and register is in app “app”, so we will put our URLs in app.urls and include them in our project URLs (inside the folder that has settings.py).
   
 >cam2webui/urls.py
   
@@ -38,7 +38,7 @@ The Django login view implements a redirect function, all we need to do is to go
   
     LOGIN_REDIRECT_URL = 'index'
   
-(We use the names we defined for our urls here. `index` is the home page.)
+(We use the names we defined for our URLs here. `index` is the home page.)
   
 ### Login template:
 The website design will not be covered in this documentation. Apart from that, we simply use for loops to display all the field necessary for login and any error corresponding to each field:
@@ -63,7 +63,7 @@ The website design will not be covered in this documentation. Apart from that, w
         </form>
     {% endblock %}
 
-Instead of creating a successfully login page after user logged in, it is easier for users to know whether they have logged in by showing the status on the top right corner of the website. Therefore, we will use an if statement in our `base.html`, which all other template extends, so user can see the status in all pages of our website.
+Instead of creating a successful login page after user logged in, it is easier for users to know whether they have logged in by showing the status on the top right corner of the website. Therefore, we will use an `{% if %}{% else %}` statement in our `base.html`, which all other template extends, so the user can see the status on all pages of our website.
   
     {% if user.is_authenticated %}
       <li><a href="/profile/">{{request.user.username}}'s Profile </a></li>
