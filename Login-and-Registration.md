@@ -1,5 +1,6 @@
 Login and logout:
 We are using a login and logout views written by Django, imported from django.contrib.auth.view.Login, this view does basic authentication such as verify username and password when users logging in.
+  
 To better distinguish the imported views and views written by ourselves, we imported auth.view (views from Django) as “auth_view” and app.view (Our views) as “app_view”.
     from . import views as app_views
     from django.contrib.auth import views as auth_views
