@@ -30,8 +30,7 @@ If we don’t specify the template for this login view, Django will look for tem
   
 Besides, after users logged out, we want them to go back to home page, so we use `next_page` parameter to redirect:
   
-    url(r'^logout/$', auth_views.logout, {'next_page': '/'}),
-  
+    url(r'^logout/$', auth_views.logout, {'next_page': '/'}),  
 The Django login view implements a redirect function, all we need to do is to go to `settings.py` and add:
   
     LOGIN_REDIRECT_URL = ‘index’
