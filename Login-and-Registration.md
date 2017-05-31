@@ -73,3 +73,28 @@ Instead of creating a successfully login page after user logged in, it is easier
 `User.is.authenticated` returns `True` if a user has logged in, then the website will display the name of the user with the links to their profile and logout. If it returns `False`, then the website will show the links to login and register.
   
 [Useful tutorial](https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html)
+  
+  
+# Register:
+  
+The first few steps for setting up user registration is like user login:
+  
+Add the url in urlpatterns in `app/urls.py`
+  
+    url(r'^register/$', app_views.register, name='register'),
+This time, we are going to create a view for or user registration. Go to `app/views.py`:
+  
+    def register(request):
+        if request.method == 'POST':
+            form1 = RegistrationForm(request.POST)
+            form2 = AdditionalForm(request.POST)
+            if form1.is_valid() and form2.is_valid():
+                model1 = form1.save()
+                model2 = form2.save(commit=False)
+                model2.user = model1
+               return redirect('email_confirmation_sent')
+        else:
+            form1 = RegistrationForm()
+            form2 = AdditionalForm()
+        return render(request, 'app/register.html', {'form1': form1, 'form2': form2}) model2.save()
+
