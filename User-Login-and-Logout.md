@@ -14,6 +14,7 @@ Since all of the links related to login and register is in app “app”, so we 
 >cam2webui/urls.py
   
     from django.conf.urls import url,include
+
     urlpatterns = [ 
     url(r'^', include('app.urls')),
     ]
@@ -21,6 +22,7 @@ Since all of the links related to login and register is in app “app”, so we 
   
     from . import views as app_views
     from django.contrib.auth import views as auth_views
+
     urlpatterns = [
     url(r'^login/$', auth_views.login, name='login'),
     url(r'^logout/$', auth_views.logout),
