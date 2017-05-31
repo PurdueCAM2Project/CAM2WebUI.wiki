@@ -92,9 +92,11 @@ This time, we are going to create a view for or user registration. Go to `app/vi
                 model1 = form1.save()
                 model2 = form2.save(commit=False)
                 model2.user = model1
-               return redirect('email_confirmation_sent')
+                model2.save()
+                return redirect('email_confirmation_sent')
         else:
             form1 = RegistrationForm()
             form2 = AdditionalForm()
         return render(request, 'app/register.html', {'form1': form1, 'form2': form2}) model2.save()
-
+  
+We use 2 forms for database management. `form1` will store required information such as username and password, and `form2` the optional information. The reason we have `commit=False` in `model2 = form2.save(commit=False)` is that we do not want form2 to create a new user, so when we create form2, it does not sync to the database, it allows us to make changes before we sync them. After we assign the form1.user to form2.user, we call `model2.save()` and the data goes to the database.
