@@ -4,7 +4,7 @@ We are using a login and logout views written by Django, imported from django.co
 To better distinguish the imported views and views written by ourselves, we imported auth.view (views from Django) as “auth_view” and app.view (Our views) as “app_view”.
     from . import views as app_views
     from django.contrib.auth import views as auth_views
-
+  
 Routes the URLS:
 Since all of the links related to login and register is in app “app”, so we will put our urls in app.urls and include them in our project urls (inside the folder that has settings.py).
 cam2webui/urls.py
