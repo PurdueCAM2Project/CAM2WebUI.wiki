@@ -6,7 +6,7 @@ To better distinguish the imported views and views written by ourselves, we impo
     from . import views as app_views
     from django.contrib.auth import views as auth_views
   
-### Routes the URLS:
+### Routing the URLS:
 Since all of the links related to login and register is in app “app”, so we will put our urls in app.urls and include them in our project urls (inside the folder that has settings.py).
   
 >cam2webui/urls.py
@@ -78,10 +78,11 @@ Instead of creating a successfully login page after user logged in, it is easier
 # Register:
   
 The first few steps for setting up user registration is like user login:
-### Routes the URLS:
+### Routing the URLS:
 Add the url in urlpatterns in `app/urls.py`
   
     url(r'^register/$', app_views.register, name='register'),
+### Writing a register view
 This time, we are going to create a view for or user registration. Go to `app/views.py`:
   
     def register(request):
@@ -93,14 +94,27 @@ This time, we are going to create a view for or user registration. Go to `app/vi
                 model2 = form2.save(commit=False)
                 model2.user = model1
                 model2.save()
-                return redirect('email_confirmation_sent')
+                return redirect('index')
         else:
             form1 = RegistrationForm()
             form2 = AdditionalForm()
-        return render(request, 'app/register.html', {'form1': form1, 'form2': form2}) model2.save()
+        return render(request, 'app/register.html', {'form1': form1, 'form2': form2})
   
-We use two forms to manage user information. `form1` will store required information such as username and password, and `form2` the optional information. The reason we have `commit=False` in `model2 = form2.save(commit=False)` is that we do not want form2 to create a new user, so when we create form2, it does not sync to the database, it allows us to make changes before we sync them. After we assign the form1.user to form2.user, we call `model2.save()` and the data goes to the database.
+We use two forms to manage user information. `form1` will store required information such as username and password, and `form2` the optional information. The reason we have `commit=False` in `model2 = form2.save(commit=False)` is that we do not want form2 to create a new user, so when we create form2, it does not sync to the database, it allows us to make changes before we sync them. After we assign the form1.user to form2.user, we call `model2.save()` and the data goes to the database. After registration, we will redirect the user to our home page.
+### Creating forms
+Now it's time to set up our forms. create a file `forms.py' in `app` and import `froms` from Django.
   
-Now it's time to set up our forms.
+    from django import forms
   
-From the function above, we named `form1` as `RegistrationForm` and `form2` as `AdditionalForm`.
+We are going to use the form `UserCreationForm` provided by Django as our `form1`, the form contains basic information we must know about our users. The form also needs a model called `User`.
+  
+    from django.contrib.auth.forms import UserCreationForm
+    from django.contrib.auth.models import User
+  
+From the function above, we assigned `form1` as `RegistrationForm`. We could simply use `UserCreationForm`, but it only comes with username and password. We want to know more about our user. Therefore, we are going to extend the `UserCreationForm` by creating a form of our own:
+  
+    class RegistrationForm(UserCreationForm):
+
+
+    from .models import RegisterUser
+
