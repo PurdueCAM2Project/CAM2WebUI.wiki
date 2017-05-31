@@ -51,7 +51,12 @@ From the function above, we assigned `form1` as `RegistrationForm`. We could sim
         class Meta:
             model = User
             fields = ('username', 'first_name', 'last_name', 'email', 'password1', 'password2')
-In our `RegistrationForm`, we defined 2 [CharField](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#charfield) and a [EmailField](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#emailfield). If we do not specify `required=False` such as
+Here we use the [User](https://docs.djangoproject.com/en/1.11/ref/contrib/auth/#user-model) model from Django, it comes with several fields containing what we defined above(name and email) but not required. Since we want to know the name and email of our users, in our `RegistrationForm`, we defined the 2 [CharField](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#charfield) and a [EmailField](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#emailfield) as required. Once we are done with defining those Fields, we need to add them into meta so the forms know which ones and in what order we want to put in. 
+  
+***
+Tips: 
+  
+If we do not specify `required=False` such as
   
     email = forms.EmailField(max_length=254, required=False)
 then it will be a required information, and it will produce an error if users do not fill in in an acceptable format(such as "12345" in `EmailField`).
@@ -60,10 +65,11 @@ If we want to put some help text next to it, we can do
   
     email = forms.EmailField(max_length=254, help_text='Required.')
 and then add the following in the template:
-
+  
     {% if field.help_text %}
       {{ field.help_text }}
     {% endif %}
+***
 
 
 
