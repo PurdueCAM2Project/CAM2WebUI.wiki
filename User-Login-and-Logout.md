@@ -1,3 +1,4 @@
+Django version 1.10.5
 # Related topics:
 [User Registration](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Registration)
 # Login and logout:
