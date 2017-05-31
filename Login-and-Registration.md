@@ -24,15 +24,15 @@ Since all of the links related to login and register is in app “app”, so we 
     url(r'^logout/$', auth_views.logout),
     ]
   
-If we don’t specify the template for this login view, Django will look for template from registration/login.html. But we want to keep our template together inside “app” folder, so we specify the template in the url:
+If we don’t specify the template for this login view, Django will look for template from `registration/login.html`. But we want to keep our template together inside `app` folder, so we specify the template in the url:
   
     url(r'^login/$', auth_views.login, {'template_name': 'app/login.html'}, name='login'),
   
-Besides, after users logged out, we want them to go back to home page, so we use next_page parameter to redirect:
+Besides, after users logged out, we want them to go back to home page, so we use `next_page` parameter to redirect:
   
     url(r'^logout/$', auth_views.logout, {'next_page': '/'}),
   
-The Django login view implements a redirect function, all we need to do is to go to settings.py and add:
+The Django login view implements a redirect function, all we need to do is to go to `settings.py` and add:
   
     LOGIN_REDIRECT_URL = ‘index’
 (We use the name we defined for our urls here.)
