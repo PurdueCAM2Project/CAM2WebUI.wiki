@@ -60,6 +60,7 @@ If we want to put some help text next to it, we can do
   
     email = forms.EmailField(max_length=254, help_text='Required.')
 and then add the following in the template:
+
     {% if field.help_text %}
       {{ field.help_text }}
     {% endif %}
