@@ -1,10 +1,5 @@
 Django version: 1.10.5
-# Related topics
-[User Login and Logout](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout)
 # User registration:
-  
-This documentation follows ["User Login and Logout"](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout).
-The first few steps for setting up user registration is like user login:
 ### Routing the URLS:
 Add the URL in `urlpatterns` in `app/urls.py`:
   
@@ -113,3 +108,5 @@ We just use 2 `{% for %}` loop to display the required information and optional 
       {% endfor %}
       </p>
     {% endfor %}
+***
+[Useful tutorial from "SIMPLE IS BETTER THAN COMPLEX"](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html)
