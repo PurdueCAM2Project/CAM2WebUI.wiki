@@ -1,3 +1,5 @@
+# Related topics
+[User Login and Logout](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout)
 # User registration:
   
 The first few steps for setting up user registration is like user login:
