@@ -2,23 +2,28 @@ Login and logout:
 We are using a login and logout views written by Django, imported from django.contrib.auth.view.Login, this view does basic authentication such as verify username and password when users logging in.
   
 To better distinguish the imported views and views written by ourselves, we imported auth.view (views from Django) as “auth_view” and app.view (Our views) as “app_view”.
-    `from . import views as app_views`
-    `from django.contrib.auth import views as auth_views`
+  
+`from . import views as app_views`
+`from django.contrib.auth import views as auth_views`
   
 Routes the URLS:
 Since all of the links related to login and register is in app “app”, so we will put our urls in app.urls and include them in our project urls (inside the folder that has settings.py).
-cam2webui/urls.py
-from django.conf.urls import url,include
-urlpatterns = [ 
-url(r'^', include('app.urls')),
-]
-app/urls.py:
-from . import views as app_views
-from django.contrib.auth import views as auth_views
-urlpatterns = [
-url(r'^login/$', auth_views.login, name='login'),
-url(r'^logout/$', auth_views.logout),
-]
+  
+>cam2webui/urls.py
+  
+`from django.conf.urls import url,include`
+`urlpatterns = [ `
+`url(r'^', include('app.urls')),`
+`]`
+>app/urls.py:
+  
+`from . import views as app_views`
+`from django.contrib.auth import views as auth_views`
+`urlpatterns = [`
+`url(r'^login/$', auth_views.login, name='login'),`
+`url(r'^logout/$', auth_views.logout),`
+`]`
+  
 If we don’t specify the template for this login view, Django will look for template from registration/login.html. But we want to keep our template together inside “app” folder, so we specify the template in the url:
 url(r'^login/$', auth_views.login, {'template_name': 'app/login.html'}, name='login'),
 Besides, after users logged out, we want them to go back to home page, so we use next_page parameter to redirect:
