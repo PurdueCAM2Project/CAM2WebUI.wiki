@@ -5,14 +5,14 @@ Django version: 1.10.5
   
 This documentation follows ["User Login and Logout"](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout).
 The first few steps for setting up user registration is like user login:
-## Routing the URLS:
+### Routing the URLS:
 Add the URL in `urlpatterns` in `app/urls.py`:
   
     urlpatterns = [ 
         url(r'^register/$', app_views.register, name='register'),
     ]
 
-## Creating forms
+### Creating forms
 Create a file `forms.py' in `app` and import `forms` from Django.
   
     from django import forms
@@ -55,7 +55,7 @@ and then add the following in the template:
 
 
 
-## Writing a register view
+### Writing a register view
 This time, we are going to create a view for or user registration. Go to `app/views.py`:
   
     def register(request):
