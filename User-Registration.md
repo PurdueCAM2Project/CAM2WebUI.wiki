@@ -1,5 +1,5 @@
-Django version: 1.10.5
 # User registration:
+Django version: 1.10.5
 ### Routing the URLS:
 Add the URL in `urlpatterns` in `app/urls.py`:
   
