@@ -1,7 +1,5 @@
 Django version 1.10.5
-# Related topics:
-[User Registration](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Registration)
-# Login and logout:
+***
 We are using login and logout views written by Django, imported from django.contrib.auth.view.Login, this view does basic authentication such as verify username and password when users logging in.
   
 To better distinguish the imported views and views written by ourselves, we imported `auth.view` (views from Django) as “auth_view” and `app.view` (Our views) as “app_view”.
