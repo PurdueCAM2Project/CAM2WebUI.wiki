@@ -34,9 +34,9 @@ Besides, after users logged out, we want them to go back to home page, so we use
   
 The Django login view implements a redirect function, all we need to do is to go to `settings.py` and add:
   
-    LOGIN_REDIRECT_URL = ‘index’
+    LOGIN_REDIRECT_URL = 'index'
   
-(We use the name we defined for our urls here.)
+(We use the names we defined for our urls here. `index` is the home page.)
   
 ### Login template:
 The website design will not be covered in this documentation. Apart from that, we simply use for loops to display all the field necessary for login and any error corresponding to each field:
