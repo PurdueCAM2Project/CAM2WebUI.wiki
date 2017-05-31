@@ -1,4 +1,4 @@
-#Related topics:
+# Related topics:
 [User Registration](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Registration)
 # Login and logout:
 We are using a login and logout views written by Django, imported from django.contrib.auth.view.Login, this view does basic authentication such as verify username and password when users logging in.
