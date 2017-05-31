@@ -108,4 +108,6 @@ We just use 2 `{% for %}` loop to display the required information and optional 
       </p>
     {% endfor %}
 ***
+Last Documentation: [User Login and Logout](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout)
+***
 [Useful tutorial from "SIMPLE IS BETTER THAN COMPLEX"](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html)
