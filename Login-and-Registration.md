@@ -61,13 +61,15 @@ The website design will not be covered in this documentation. Apart from that, w
         </form>
     {% endblock %}
 
-Instead of creating a successfully login and logout page, it is easier for users to know whether they have logged by showing the status on the website at the top right corner. Therefore, we will use an if statement in our “base.html”, which all other template extends, so user can see the status in all pages of our website.
-{% if user.is_authenticated %}
-<li><a href="/profile/">{{request.user.username}}'s Profile </a></li>
-<li><a href="/logout/">Logout</a></li>
-{% else %}
-<li><a href="/login/">Login</a></li>
-<li><a href="/register/">Register</a></li>
-{% endif %}
-“User.is.authenticated” return true if a user has logged in, then the website will display the name of the user with the links to their profile and logout. If it returns false, then the website will show the links to login and register.
+Instead of creating a successfully login page after user logged in, it is easier for users to know whether they have logged in by showing the status on the top right corner of the website. Therefore, we will use an if statement in our `base.html`, which all other template extends, so user can see the status in all pages of our website.
+  
+    {% if user.is_authenticated %}
+      <li><a href="/profile/">{{request.user.username}}'s Profile </a></li>
+      <li><a href="/logout/">Logout</a></li>
+    {% else %}
+      <li><a href="/login/">Login</a></li>
+      <li><a href="/register/">Register</a></li>
+    {% endif %}
+`User.is.authenticated` returns `True` if a user has logged in, then the website will display the name of the user with the links to their profile and logout. If it returns `False`, then the website will show the links to login and register.
+  
 Useful tutorial: https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html
