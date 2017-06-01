@@ -15,7 +15,7 @@ Since all of the links related to login and register is in app “app”, so we 
     from django.conf.urls import url,include
 
     urlpatterns = [ 
-    url(r'^', include('app.urls')),
+        url(r'^', include('app.urls')),
     ]
 >app/urls.py:
   
@@ -23,8 +23,8 @@ Since all of the links related to login and register is in app “app”, so we 
     from django.contrib.auth import views as auth_views
 
     urlpatterns = [
-    url(r'^login/$', auth_views.login, name='login'),
-    url(r'^logout/$', auth_views.logout),
+        url(r'^login/$', auth_views.login, name='login'),
+        url(r'^logout/$', auth_views.logout),
     ]
   
 If we don’t specify the template for this login view, Django will look for template from `registration/login.html`. But we want to keep our template together inside `app` folder, so we specify the template in the url:
