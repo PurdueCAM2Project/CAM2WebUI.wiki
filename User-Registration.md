@@ -6,7 +6,7 @@ Add the URL in `urlpatterns` in `app/urls.py`:
         url(r'^register/$', app_views.register, name='register'),
     ]
 
-### Creating forms
+### Creating forms:
 Create a file `forms.py` in `app` and import `forms` from Django.
   
     from django import forms
@@ -78,7 +78,7 @@ Now we go back to `app/forms.py` to add our second form.
 Because we will use exactly the RegisterUser model we just created, so we don't need to define any other fields. However, we do want to exclude the 'user' object that relates the `RegisterUser` model to the user, but we don't want to create a new user object with the same information in the database. Recall that this model is to store optional information, and all the crucial information is in our first form `RegistrationForm`.
 
 
-### Writing a register view
+### Writing a register view:
 Now, we are going to create a view for or user registration. Go to `app/views.py` and add the following:
   
     def register(request):
@@ -98,7 +98,7 @@ Now, we are going to create a view for or user registration. Go to `app/views.py
   
 The reason we have `commit=False` in `model2 = form2.save(commit=False)` is that we do not want `form2` to create a new user, so when we create `form2`, it does not sync to the database, it allows us to make changes before we sync them. After we assign the `form1.user` to `form2.user`, we call `model2.save()` and the data of `form1` and `form2` goes under the same user in the database. After registration, we will redirect the user to our home page(`redirect('index')`).
 
-### Template
+### Template:
 We just use 2 `{% for %}` loop to display the required information and optional information as 2 columns:
   
     {% for field in form1 %} <!-- or for field in form2 -->
