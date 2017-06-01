@@ -99,7 +99,7 @@ Now, we are going to create a view for or user registration. Go to `app/views.py
 The reason we have `commit=False` in `model2 = form2.save(commit=False)` is that we do not want `form2` to create a new user, so when we create `form2`, it does not sync to the database, it allows us to make changes before we sync them. After we assign the `form1.user` to `form2.user`, we call `model2.save()` and the data of `form1` and `form2` goes under the same user in the database. After registration, we will redirect the user to our home page(`redirect('index')`).
 
 ### Template:
-We just use 2 `{% for %}` loop to display the required information and optional information as 2 columns:
+We just use 2 `{% for %}` loops to display the required information and optional information as 2 columns:
   
     {% for field in form1 %} <!-- or for field in form2 -->
       <p>
