@@ -11,7 +11,7 @@ Create a file `forms.py` in `app` and import `forms` from Django.
   
     from django import forms
   
-We are going to use the form `UserCreationForm` provided by Django as our `form1`, the form contains basic information we must know about our users. The form also needs a model called ["User"](https://docs.djangoproject.com/en/1.11/ref/contrib/auth/#user-model):
+We are going to use the form `UserCreationForm` provided by Django as our `form1`, the form contains basic information we must know about our users. The form also needs a model called "[User](https://docs.djangoproject.com/en/1.11/ref/contrib/auth/#user-model)":
   
     from django.contrib.auth.forms import UserCreationForm
     from django.contrib.auth.models import User
