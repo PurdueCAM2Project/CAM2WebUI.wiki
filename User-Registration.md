@@ -39,6 +39,7 @@ when we define a field, it will be a required information by default, and it wil
 2. If we want to put some [help text](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#help-text) next to it, we can do
   
     email = forms.EmailField(max_length=254, help_text='Blah blah blah.')
+  
 and then add the following in the template:
   
     {% if field.help_text %}
