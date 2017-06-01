@@ -4,13 +4,13 @@ Welcome to the CAM2WebUI wiki!
 
 [Git and GitHub](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Git-and-GitHub)
 
-[Heroku](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Heroku)
-
-[Html templates content modification](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Html-templates-content-modification)
-
 [Viewing the Website Locally](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Viewing-the-Website-Locally)
 
+[Heroku](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Heroku)
+
 [virtualenv](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-virtualenv)
+
+[Html templates content modification](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Html-templates-content-modification)
 
 ### Documentation
 [User Login and Logout](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Login-and-Logout)
