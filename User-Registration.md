@@ -7,7 +7,7 @@ Add the URL in `urlpatterns` in `app/urls.py`:
     ]
 
 ### Creating forms
-Create a file `forms.py' in `app` and import `forms` from Django.
+Create a file `forms.py` in `app` and import `forms` from Django.
   
     from django import forms
   
@@ -31,17 +31,17 @@ Here we use the [User](https://docs.djangoproject.com/en/1.11/ref/contrib/auth/#
 ***
 Tips: 
   
-1. In the form that we created, if we do not specify `required=False` such as
+In the form that we created, if we do not specify `required=False` such as
 
     email = forms.EmailField(max_length=254, required=False)
     
-  when we define a field, it will be a required information by default, and it will produce an error if users do not enter in an acceptable format(such as "12345" in `EmailField`).
+when we define a field, it will be a required information by default, and it will produce an error if users do not enter in an acceptable format(such as "12345" in `EmailField`).
   
-2. If we want to put some [help text](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#help-text) next to it, we can do
+If we want to put some [help text](https://docs.djangoproject.com/en/1.11/ref/forms/fields/#help-text) next to it, we can do
   
     email = forms.EmailField(max_length=254, help_text='Blah blah blah.')
   
-  and then add the following in the template:
+and then add the following in the template:
   
     {% if field.help_text %}
       {{ field.help_text }}
