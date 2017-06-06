@@ -12,8 +12,6 @@ Welcome to the CAM2WebUI wiki!
 
 [Html templates content modification](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Html-templates-content-modification)
 
-[Django Selenium Test](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Django-Selenium-test)
-
 
 
 ### Documentation
@@ -21,3 +19,4 @@ Welcome to the CAM2WebUI wiki!
 
 [User Registration](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Registration)
 
+[Django Selenium Test](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Django-Selenium-test)
