@@ -112,3 +112,78 @@ Update the urls.py add the social-auth-app-django urls:
 url(r'^oauth/', include('social_django.urls', namespace='social')),
 ```
 
+## GitHub Authentication
+
+
+Log in to your GitHub account, go to Settings. In the left menu you will see Developer settings. Click on OAuth applications.
+
+In the OAuth applications screen click on Register a new application. 
+
+Fill in the form with any name, url or description. The only important one is Authorization callback URL:
+
+Notice that I’m putting a localhost URL. **http://localhost:8000/oauth/complete/github/. You must use this url to accomplish oauth login for github.**
+
+
+After you create the app, you can get:
+
+* client id
+
+* client secret
+
+Copy and paste those items and send them into the environment. Don't make it public!!
+
+Then in settings.py, add two varialbes called 'SOCIAL_AUTH_GITHUB_KEY' and 'SOCIAL_AUTH_GITHUB_SECRET'
+
+```
+SOCIAL_AUTH_GITHUB_KEY = os.environ['GITHUB_KEY']
+SOCIAL_AUTH_GITHUB_SECRET = os.environ['GITHUB_SECRET']
+```
+
+Settings for github login is finished!
+
+
+## Google Authentication
+
+For google authentication, it is similar to github authentication. This time we need to acquire google credentials.
+
+Visit [https://console.developers.google.com/apis/credentials](https://console.developers.google.com/apis/credentials)
+
+Click on 'create credentials' -> 'oauth client id' -> 'web application' -> Fill in the form
+
+The same as before, the only important one is Authorized redirect URIs:
+
+Notice that I’m putting a localhost URL. **http://localhost:8000/oauth/complete/google-oauth2/. You must use this url to accomplish oauth login for google.**
+
+After you create the app, you can get:
+
+* client id
+
+* client secret
+
+Copy and paste those items and send them into the environment. Don't make it public!!
+
+Then in settings.py, add two varialbes called 'SOCIAL_AUTH_GOOGLE_OAUTH2_KEY' and 'SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET'
+
+```
+SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = os.environ['GOOGLE_LOGIN_KEY']
+SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = os.environ['GOOGLE_LOGIN_SECRET']
+```
+
+Google oauth has one more step than github login. If you just finish this step, you will still get an error. You need to enable Google+ API
+
+On the same page left side, choose 'library', in Social APIs column choose Google+ API: click on enable to enable google+ API.
+
+
+## Add url in page
+
+```
+
+<li>
+<a href="{% url 'social:begin' 'github' %}">Login with Github</a>
+
+<a href="{% url 'social:begin' 'google-oauth2' %}">Login with Google</a>
+</li>
+
+Now you can try to login with github and google!
+
+```
