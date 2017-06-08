@@ -12,6 +12,8 @@ Welcome to the CAM2WebUI wiki!
 
 [Html templates content modification](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Html-templates-content-modification)
 
+[Set up selenium test environment](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Set-up-selenium-test-environment)
+
 
 
 ### Documentation
