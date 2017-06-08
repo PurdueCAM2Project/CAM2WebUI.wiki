@@ -92,3 +92,23 @@ AUTHENTICATION_BACKENDS = (
 ```
 
 
+Let’s set the default values for the LOGIN_URL, LOGOUT_URL and the LOGIN_REDIRECT_URL. The LOGIN_REDIRECT_URL will be used to redirect the user after authenticating from Django Login and Social Auth.
+
+```
+LOGIN_URL = 'login'
+LOGOUT_URL = 'logout'
+LOGIN_REDIRECT_URL = 'home'
+
+SOCIAL_AUTH_LOGIN_ERROR_URL = '/register/'
+SOCIAL_AUTH_LOGIN_REDIRECT_URL = '/oauthinfo/'
+SOCIAL_AUTH_RAISE_EXCEPTIONS = False
+```
+
+Update the urls.py add the social-auth-app-django urls:
+
+
+
+```
+url(r'^oauth/', include('social_django.urls', namespace='social')),
+```
+
