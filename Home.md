@@ -21,8 +21,8 @@ Welcome to the CAM2WebUI wiki!
 
 [User Registration](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/User-Registration)
 
-[Django Selenium Test](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Django-Selenium-test)
+[Django Selenium Test](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Django-Selenium-test)
 
-[Third Party Login](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/%5BGuide%5D-Third-party-login)
+[Third Party Login](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Django-Selenium-test)
 
 
