@@ -27,4 +27,6 @@ Welcome to the CAM2WebUI wiki!
 
 [Upload and Create Google Fusion Table](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Upload-and-Create-Google-Fusion-Table)
 
+[Synchronize Google Fusion Table](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Synchronize-Google-Fusion-Table)
+
 
