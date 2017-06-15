@@ -23,6 +23,6 @@ Welcome to the CAM2WebUI wiki!
 
 [Django Selenium Test](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Django-Selenium-test)
 
-[Third Party Login](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Django-Selenium-test)
+[Third Party Login](https://github.com/PurdueCAM2Project/CAM2WebUI/wiki/Third-party-login)
 
 
